@@ -266,6 +266,8 @@ LUNA 16
 
 [MIMIC - Medical Information Mart for Intensive Care - A large dataset by MIT and made available through Github] (https://mimic.mit.edu/)
 
+[Code Sentinel Data - Synthetic clinical datasets in OMOP CDM built from published disease models, with paired observed/ground-truth tables. 59 free samples on Hugging Face.](https://huggingface.co/codesentineldata)
+
 
 
 ### Conferences
